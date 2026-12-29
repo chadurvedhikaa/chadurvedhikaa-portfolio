@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The personal portfolio of Chadurvedhikaa N — MBA candidate, commerce graduate, creative marketer and Toastmasters leader.">
+<title>Chadurvedhikaa | My Little Universe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#392753;--deep:#39244f;--purple:#76539b;--lilac:#c99be9;--pink:#f0d8f4;--paper:#fff5ff;--muted:#705d80;--shadow:0 12px 30px #43265b24}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:#f4ddf5;color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:#3d2a55ed;color:#fff;padding:13px 3.2%;display:flex;align-items:center;justify-content:space-between;gap:20px;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff35}
+.brand{font:700 25px Kalam,cursive;white-space:nowrap}.nav{display:flex;gap:clamp(12px,2.1vw,32px);align-items:center;justify-content:center;flex-wrap:wrap}.nav a{font-size:13px;font-weight:600;opacity:.9;padding:8px 0;border-bottom:2px solid transparent}.nav a:hover,.nav a.active{border-color:#e7b7f5;opacity:1}.nav span{margin-right:6px}.top-note{font:18px Kalam,cursive;white-space:nowrap}
+.hero{min-height:520px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:55px 7.5%;gap:35px;background:linear-gradient(90deg,#392653ee 0%,#604276c9 48%,#76538b70 100%),url("assets/hero-purple.png") center/cover;color:white;overflow:hidden}
+.hero-copy{max-width:650px}.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#f0d7ff;font-weight:700}.hero h1{font:700 clamp(44px,6vw,76px)/1.05 Kalam,cursive;margin:12px 0;color:#fff}.hero h1 em{color:#e2aafa;font-style:normal}.hero .tagline{font:22px Kalam,cursive;color:#f8eafa;margin:12px 0 22px}.hero p{line-height:1.7;color:#f4eafa;max-width:570px}.pills{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.pill{padding:8px 13px;border:1px solid #ffffff66;border-radius:30px;background:#ffffff18;font-size:12px}.cta{display:inline-block;background:#e9c3f4;color:#4b3263;border-radius:28px;padding:13px 22px;font-weight:700;margin-top:8px;box-shadow:0 6px 20px #24153644}.hero-side{display:flex;justify-content:center;align-items:center}.polaroid{background:#fff1fb;padding:13px 13px 44px;transform:rotate(3deg);max-width:350px;width:100%;box-shadow:0 20px 50px #21122c70}.polaroid img{display:block;width:100%;height:270px;object-fit:cover;object-position:70% center}.polaroid small{display:block;color:#56396b;text-align:center;font:18px Kalam,cursive;margin-top:8px}
+.quicklinks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:22px 3%;background:#eacaf0}.quick{background:#fff3ff;border-radius:20px;padding:22px 18px;min-height:145px;box-shadow:var(--shadow);transition:.2s}.quick:hover{transform:translateY(-5px)}.quick .ico{font-size:27px}.quick h3{margin:12px 0 5px;font-size:17px}.quick p{margin:0;color:var(--muted);font-size:13px}
+section.content{padding:75px max(6%,calc((100% - 1120px)/2));}.section-head{margin-bottom:28px}.section-head .kicker{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#9566ad;font-weight:700}.section-head h2{font:700 42px Kalam,cursive;margin:5px 0;color:#49305f}.section-head p{color:var(--muted);margin:0;line-height:1.6}.about-grid,.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:#fff7ff;border:1px solid #ead5ef;border-radius:22px;padding:25px;box-shadow:var(--shadow)}.card h3{margin:0 0 10px;color:#56396d}.card p,.card li{line-height:1.7;color:#685777;font-size:14px}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:15px}.fact{background:#f5e4f8;border-radius:15px;padding:14px}.fact strong{display:block;font-size:13px}.fact span{font-size:12px;color:#786486}
+.timeline{display:grid;gap:15px}.item{background:#fff7ff;border-left:5px solid #bd8bd8;border-radius:16px;padding:20px 22px;box-shadow:var(--shadow)}.item .date{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#986cb0;font-weight:700}.item h3{margin:7px 0 3px;color:#4d3264}.item .place{font-size:13px;color:#826c91;margin-bottom:8px}.item p,.item li{font-size:14px;line-height:1.65;color:#665474}.item ul{padding-left:19px;margin:8px 0}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.skill{background:#f0ddf5;border:1px solid #e3c8ed;padding:9px 13px;border-radius:24px;font-size:13px;color:#573c6d}.award-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.award{background:#fff7ff;border-radius:17px;padding:18px;box-shadow:var(--shadow);font-weight:600}.award span{display:block;font-size:24px;margin-bottom:8px}.hobby-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.hobby{background:#fff7ff;border-radius:18px;padding:20px;box-shadow:var(--shadow)}.hobby .emoji{font-size:28px}.hobby h3{margin:8px 0}.hobby p{font-size:13px;line-height:1.6;color:#705d80;margin:0}
+.quote{background:#4a315f;color:#fff;border-radius:22px;padding:28px;text-align:center;font:22px Kalam,cursive;margin-top:22px}.footer{background:#3b2852;color:#f9eafa;padding:25px 5%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}.footer .signature{font:20px Kalam,cursive}
+.note{font-size:12px;color:#8b7895;margin-top:14px}
+@media(max-width:850px){.topbar{align-items:flex-start;flex-direction:column}.nav{justify-content:flex-start}.hero{grid-template-columns:1fr;padding:48px 7%}.hero-side{display:none}.quicklinks{grid-template-columns:repeat(2,1fr)}.award-grid,.hobby-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.nav{gap:9px 16px}.nav a{font-size:12px}.top-note{display:none}.hero{min-height:500px}.quicklinks{grid-template-columns:1fr 1fr}.about-grid,.two-col,.facts,.award-grid,.hobby-grid{grid-template-columns:1fr}.section-head h2{font-size:35px}section.content{padding:55px 6%}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home">cV ♡</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="active" href="#home"><span>⌂</span>Home</a>
+    <a href="#about"><span>♙</span>About Me</a>
+    <a href="#education"><span>🎓</span>Education</a>
+    <a href="#experience"><span>▣</span>Experience</a>
+    <a href="#leadership"><span>🏅</span>Leadership</a>
+    <a href="#skills"><span>✦</span>Skills</a>
+    <a href="#interests"><span>♫</span>Hobbies & More</a>
+  </nav>
+  <div class="top-note">dream • plan • achieve ♡</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">A little introduction</div>
+    <h1>Hi, I'm<br><em>Chadurvedhikaa!</em></h1>
+    <div class="tagline">A curious mind, a creative soul, and a lifelong learner. ♡</div>
+    <p>MBA candidate at PES University and commerce graduate from Transcend Degree College. I enjoy bringing people together, communicating ideas, creating meaningful experiences and learning something new along the way.</p>
+    <div class="pills"><span class="pill">MBA Candidate</span><span class="pill">Creative Marketer</span><span class="pill">Toastmasters Leader</span><span class="pill">Aspiring HR Professional</span><span class="pill">BTS ARMY ♡</span></div>
+    <a class="cta" href="#about">Explore My World ↓</a>
+  </div>
+  <div class="hero-side"><div class="polaroid"><img src="assets/hero-purple.png" alt="Purple scrapbook collage with music, photography and a sunset Polaroid"><small>collecting moments, creating memories ♡</small></div></div>
+</section>
+
+<div class="quicklinks">
+  <a class="quick" href="#about"><div class="ico">♡</div><h3>About Me</h3><p>Get to know me better!</p></a>
+  <a class="quick" href="#education"><div class="ico">🎓</div><h3>Education</h3><p>My academic journey</p></a>
+  <a class="quick" href="#experience"><div class="ico">💼</div><h3>Experience</h3><p>Learning by doing</p></a>
+  <a class="quick" href="#leadership"><div class="ico">🏅</div><h3>Leadership</h3><p>Growing through people</p></a>
+  <a class="quick" href="#interests"><div class="ico">🎧</div><h3>Hobbies & More</h3><p>Beyond academics...</p></a>
+</div>
+
+<section class="content" id="about">
+  <div class="section-head"><div class="kicker">A little about me</div><h2>More than a resume...</h2><p>Curious by nature, creative by choice, and always open to learning.</p></div>
+  <div class="about-grid">
+    <article class="card"><h3>Hello there! ♡</h3><p>I am a commerce graduate and MBA candidate with interests in communication, marketing, event coordination and customer experience. Looking ahead, I aspire to build a career in Human Resources (HR), where I can bring people together, support employee growth and help create positive workplace experiences. My experiences have helped me become adaptable, organised and comfortable working with different people. I enjoy taking initiative, exploring ideas and turning them into thoughtful outcomes.</p><p>From creating digital content and supporting workshops to hosting guests and coordinating teams, I value the details that make an experience memorable.</p></article>
+    <article class="card"><h3>What makes me, me</h3><div class="facts"><div class="fact"><strong>Creative thinking</strong><span>Ideas, content & storytelling</span></div><div class="fact"><strong>People person</strong><span>Communication & active listening</span></div><div class="fact"><strong>Always learning</strong><span>Curiosity & adaptability</span></div><div class="fact"><strong>Taking initiative</strong><span>Coordination & execution</span></div></div></article>
+  </div>
+</section>
+
+<section class="content" id="education" style="background:#f0dcf3">
+  <div class="section-head"><div class="kicker">The learning journey</div><h2>Education 🎓</h2><p>Every chapter has taught me something new.</p></div>
+  <div class="timeline">
+    <article class="item"><div class="date">October 2026 – July 2028</div><h3>Master of Business Administration (MBA)</h3><div class="place">PES University, RR Campus · Faculty of Management and Commerce · Bengaluru</div><p>Currently pursuing an MBA while contributing to campus life as a CXO Core Team Member and Head of Guest Associates.</p></article>
+    <article class="item"><div class="date">2020 – 2022</div><h3>Higher Secondary Education · Grades 11–12</h3><div class="place">Transcend Group of Institutions · Bengaluru</div><p>Completed higher secondary education before progressing to a Bachelor of Commerce.</p></article>
+    <article class="item"><div class="date">2022 – 2025</div><h3>Bachelor of Commerce (B.Com)</h3><div class="place">Transcend Degree College · Bangalore University · Bengaluru</div><p>Active member and officer of Transcend Toastmasters Club-2, developing communication, leadership and public-speaking skills alongside academics.</p></article>
+    <article class="item"><div class="date">March 2010 – March 2020</div><h3>School Education · Grades 1–10</h3><div class="place">Sri Kumarans Children’s Home</div><p>Built a foundation in learning, curiosity and extracurricular participation.</p></article>
+  </div>
+</section>
+
+<section class="content" id="experience">
+  <div class="section-head"><div class="kicker">Learning by doing</div><h2>Internships & Experience</h2><p>Hands-on experiences that strengthened my creativity, coordination and people skills.</p></div>
+  <div class="timeline">
+    <article class="item"><div class="date">February 2025 – December 2025</div><h3>Marketing Executive (Internship) · Colors and Me</h3><div class="place">Dot Mandala Art Company · Bengaluru</div><ul><li>Designed promotional posters, social media creatives and Instagram Reels to increase brand visibility and promote workshops and celebrations.</li><li>Created SEO-conscious product descriptions and website content; contributed to website design, product listings, market research and visual presentation.</li><li>Conducted creative art workshops and children's birthday events, planning games and activities.</li><li>Photographed and edited products and supported varnishing, finishing and packaging of handcrafted Dot Mandala products.</li></ul></article>
+    <article class="item"><div class="date">April 2024 – May 2024</div><h3>Customer Relations Intern · Cloudnine Group of Hospitals</h3><div class="place">Kanakapura Road · Bengaluru · On-site</div><ul><li>Supported outpatient floor coordination and patient flow through communication across hospital departments.</li><li>Worked alongside Medical Records and Inpatient Billing teams, gaining exposure to documentation and billing workflows.</li><li>Supported customer-facing operations across floors, strengthening interpersonal communication, adaptability and real-time problem-solving.</li></ul></article>
+    <article class="item"><div class="date">Additional internship exposure</div><h3>Happimynd</h3><p>Completed an earlier internship experience, adding to my exposure to professional work and learning.</p></article>
+    <article class="item"><div class="date">Sustainability experience</div><h3>Earth5R</h3><p>Earth5R is an environmental sustainability organisation that works with communities and businesses to create practical solutions for a more sustainable future.</p></article>
+  </div>
+</section>
+
+<section class="content" id="leadership" style="background:#f0dcf3">
+  <div class="section-head"><div class="kicker">Taking initiative</div><h2>Leadership & Campus Involvement</h2><p>Creating connections, supporting teams and helping events come together.</p></div>
+  <div class="timeline">
+    <article class="item"><div class="date">October 2026 – Present</div><h3>Head of Guest Associates & Core Team Member · CXO Team</h3><div class="place">PES University · Faculty of Management and Commerce</div><ul><li>Lead guest associate coordination to welcome, host and liaise with visiting speakers, industry professionals and academic guests.</li><li>Support planning, team coordination and hospitality for club events and speaker sessions alongside the MBA core team.</li></ul></article>
+    <article class="item"><div class="date">June 2023 – September 2025</div><h3>Club Officer & Member · Transcend Toastmasters Club-2</h3><div class="place">Bengaluru South</div><ul><li>Served as Vice President Public Relations (VPPR), leading club outreach, promotional communications, executive team coordination and member engagement campaigns.</li><li>Also served as Associate to VP Membership, Associate Secretary and Associate Sergeant at Arms, supporting onboarding, records, documentation and meeting logistics.</li><li>Developed public speaking, impromptu speaking, active listening and constructive evaluation skills.</li></ul></article>
+  </div>
+  <div class="section-head" style="margin-top:34px"><div class="kicker">Little wins worth celebrating</div><h2>Awards & Recognition</h2></div>
+  <div class="award-grid"><div class="award"><span>🏆</span>Best Associate of the Term<br><small>Associate to VP Membership, Transcend Toastmasters Club-2</small></div><div class="award"><span>🎭</span>Best Entertainer Award<br><small>Recognised in the final semester of B.Com</small></div><div class="award"><span>🎤</span>Club Speech & Evaluation Certificates<br><small>Best Speaker, Best Evaluator and Best Table Topics</small></div><div class="award"><span>🥈</span>2nd Runner-Up · Business Summit<br><small>Recognised in the HR vertical</small></div></div>
+</section>
+
+<section class="content" id="skills">
+  <div class="section-head"><div class="kicker">Things I bring to the table</div><h2>Skills & Certifications</h2><p>A growing toolkit built through coursework, practice and hands-on experience.</p></div>
+  <div class="two-col">
+    <article class="card"><h3>Communication & Coordination</h3><div class="skills"><span class="skill">Public Speaking</span><span class="skill">Guest Hosting</span><span class="skill">Active Listening</span><span class="skill">Stakeholder Coordination</span><span class="skill">Event Coordination</span><span class="skill">Time Management</span><span class="skill">Documentation</span><span class="skill">Team Collaboration</span></div></article>
+    <article class="card"><h3>Marketing & Digital Content</h3><div class="skills"><span class="skill">Digital Marketing</span><span class="skill">Instagram Reels</span><span class="skill">Promotional Creatives</span><span class="skill">SEO Copywriting</span><span class="skill">Product Photography</span><span class="skill">Photo Editing</span><span class="skill">Visual Storytelling</span><span class="skill">Market Research</span></div></article>
+    <article class="card"><h3>Tools & Technology</h3><div class="skills"><span class="skill">Microsoft Excel</span><span class="skill">Microsoft Word</span><span class="skill">PowerPoint</span><span class="skill">Canva</span><span class="skill">Claude Skills</span><span class="skill">Gemini Notebook</span><span class="skill">Website Content Editing</span></div><p>LinkedIn assessments passed in Microsoft Excel and Microsoft Word.</p></article>
+    <article class="card"><h3>Certifications & Learning</h3><p>Google Digital Marketing learning and certification preparation, as previously discussed.</p><p>LinkedIn Skill Assessments: Microsoft Excel and Microsoft Word.</p><p class="note">Add any additional completed certificates here when you have their exact titles.</p></article>
+  </div>
+  <div class="card" style="margin-top:20px"><h3>Languages</h3><div class="skills"><span class="skill">English</span><span class="skill">Hindi</span><span class="skill">Kannada</span><span class="skill">Tamil</span></div></div>
+</section>
+
+<section class="content" id="interests" style="background:#f0dcf3">
+  <div class="section-head"><div class="kicker">Beyond academics</div><h2>Hobbies & More ♡</h2><p>The little things that keep me inspired, curious and happy.</p></div>
+  <div class="hobby-grid">
+    <article class="hobby"><div class="emoji">📸</div><h3>Photography</h3><p>Capturing moments, perspectives and little details worth remembering.</p></article>
+    <article class="hobby"><div class="emoji">🎧</div><h3>Music Lover</h3><p>From feel-good English songs to Korean music, music is always part of my day.</p></article>
+    <article class="hobby"><div class="emoji">💜</div><h3>K-pop & BTS</h3><p>A proud BTS ARMY, with love for BTS, SEVENTEEN, Lisa and Jennie.</p></article>
+    <article class="hobby"><div class="emoji">✍️</div><h3>Poetry & Creative Writing</h3><p>Expressive storytelling, playing with words and finding meaning in moments.</p></article>
+    <article class="hobby"><div class="emoji">🎨</div><h3>Dot Mandala Art & Crafts</h3><p>Enjoying hands-on creativity, crafting and the art of making something by hand.</p></article>
+    <article class="hobby"><div class="emoji">🫧</div><h3>Resin Art</h3><p>Experimenting with colours, textures and handmade resin creations.</p></article>
+    <article class="hobby"><div class="emoji">📚</div><h3>Reading Books</h3><p>Enjoying books, discovering new ideas and getting lost in different stories.</p></article>
+    <article class="hobby"><div class="emoji">🌍</div><h3>Travel & New Cultures</h3><p>Exploring new places, learning from cultures and collecting memories.</p></article>
+    <article class="hobby"><div class="emoji">🌱</div><h3>Self-Learning</h3><p>Exploring new skills, AI tools and creative ways to grow.</p></article>
+    <article class="hobby"><div class="emoji">✨</div><h3>Good Vibes</h3><p>Staying curious, meeting people and finding joy in everyday experiences.</p></article>
+  </div>
+  <div class="quote">“I have come to love myself for who I am, for who I was, and for who I hope to become.” — RM, BTS ♡</div>
+</section>
+</main>
+<footer class="footer"><div>Let's connect · Bengaluru, India</div><div class="signature">Just a girl with big dreams ♡</div><div>Made with a little creativity & lots of lavender</div></footer>
+<script>
+const links=[...document.querySelectorAll('.nav a')];
+const sections=[...document.querySelectorAll('main section[id]')];
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));}})},{rootMargin:'-35% 0px -55% 0px'});
+sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>
